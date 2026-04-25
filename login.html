@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - NyotaTech Business Suite</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Professional Top Navigation Menu -->
+    <nav class="top-menu">
+        <div class="menu-brand">NyotaTech Business Suite</div>
+        <ul class="menu-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Agenda</a></li>
+            <li><a href="about.html">Contact Us</a></li>
+            <li><a href="login.html" class="active">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="content-container">
+        <div class="logo-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+            </svg>
+        </div>
+        
+        <h1>NyotaTech Business Suite</h1>
+        <p class="subtitle">Your intelligent coding tutor.</p>
+
+        <!-- Custom Login Styles locally appended for spacing -->
+        <style>
+            .input-group { text-align: left; margin-bottom: 24px; }
+            .input-group label { display: block; font-size: 0.85rem; margin-bottom: 8px; color: var(--text-main); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+            input { width: 100%; padding: 14px 18px; font-size: 1rem; font-family: inherit; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.2); color: var(--text-main); outline: none; transition: all 0.3s ease; box-sizing: border-box; }
+            input::placeholder { color: rgba(255,243,230,0.3); }
+            input:focus { border-color: var(--primary-color); background: rgba(0,0,0,0.4); box-shadow: 0 0 0 3px rgba(255,243,230,0.15); }
+            .login-btn-wrapper { margin-top: 15px; }
+            .footer-text { margin-top: 30px; font-size: 0.9rem; color: var(--text-muted); }
+            .footer-text a { color: var(--primary-color); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+            .footer-text a:hover { color: #fff; text-shadow: 0 0 10px rgba(255,243,230,0.5); }
+        </style>
+
+        <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="student@example.com">
+        </div>
+
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••">
+        </div>
+
+        <div class="login-btn-wrapper">
+            <button class="cta-button" onclick="login()" style="width: 100%; border: none; cursor: pointer;">Log In securely</button>
+        </div>
+        
+        <p class="footer-text">New student? <a href="#">Create an account</a></p>
+    </div>
+
+    <script>
+        function login() {
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if(email.length > 0 && password.length > 0) {
+                alert("Welcome back to NyotaTech Business Suite! Loading your agenda...");
+            } else {
+                alert("Please enter both your email and password.");
+            }
+        }
+    </script>
+</body>
+</html>
